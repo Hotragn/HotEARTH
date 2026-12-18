@@ -4,8 +4,8 @@
     "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE",
     "catalog_number": 25544,
     "name": "ISS (ZARYA)",
-    "fetched_at": "2026-12-17T21:28:02Z",
-    "epoch": "2026-12-17T12:20:25Z",
+    "fetched_at": "2026-12-18T11:33:30Z",
+    "epoch": "2026-12-17T20:04:39Z",
     "tle_line0": "ISS (ZARYA)",
     "underlying_data": "US Space Force / 18th Space Defense Squadron (18 SDS), obtained via Space-Track and redistributed by CelesTrak",
     "license": "Underlying orbital data is US Government work, public domain (17 U.S.C. 105). CelesTrak imposes no license fee or attribution requirement; the binding condition is its Usage Policy (rate limits + caching).",
@@ -18,30 +18,30 @@
   },
   "tle": {
     "name": "ISS (ZARYA)",
-    "line1": "1 25544U 98067A   26351.51417285  .00004360  00000+0  84590-4 0  9992",
-    "line2": "2 25544  51.6314 112.7510 0006962 138.7436 221.4080 15.49907948600171"
+    "line1": "1 25544U 98067A   26351.83655880  .00003743  00000+0  73765-4 0  9998",
+    "line2": "2 25544  51.6313 111.1537 0006976 139.6865 220.4642 15.49910440600223"
   },
   "others": [
     {
       "catalog_number": 20580,
       "name": "HST",
-      "epoch": "2026-12-17T02:25:22Z",
+      "epoch": "2026-12-18T01:51:51Z",
       "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=20580&FORMAT=TLE",
       "tle": {
         "name": "HST",
-        "line1": "1 20580U 90037B   26351.10095316  .00003987  00000+0  11562-3 0  9990",
-        "line2": "2 20580  28.4729 268.6533 0002212  24.3224 335.7477 15.32645742816646"
+        "line1": "1 20580U 90037B   26352.07767543  .00003295  00000+0  94288-4 0  9994",
+        "line2": "2 20580  28.4728 261.9586 0002257  34.1169 325.9572 15.32651951816797"
       }
     },
     {
       "catalog_number": 48274,
       "name": "CSS (TIANHE)",
-      "epoch": "2026-12-17T06:37:54Z",
+      "epoch": "2026-12-18T04:09:07Z",
       "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=48274&FORMAT=TLE",
       "tle": {
         "name": "CSS (TIANHE)",
-        "line1": "1 48274U 21035A   26351.27632470  .00011355  00000+0  14415-3 0  9996",
-        "line2": "2 48274  41.4699 289.2914 0005560  55.4952 304.6411 15.59288086321761"
+        "line1": "1 48274U 21035A   26352.17299544  .00010356  00000+0  13174-3 0  9998",
+        "line2": "2 48274  41.4699 283.8466 0005433  63.9028 296.2369 15.59308515321904"
       }
     }
   ]
